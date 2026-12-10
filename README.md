@@ -2,7 +2,7 @@
 
 A cinematic, streaming-inspired personal portfolio for **Shubham Shrivastava** — Computer Science and Engineering graduate (Lovely Professional University, 2026) exploring software engineering, artificial intelligence, data analytics, system design, and product development.
 
-> A personal portfolio with a fictional streaming-platform aesthetic. It is not affiliated with Netflix or any other streaming service and uses none of their logos. Original design foundation adapted from `Sushmitadasari/Portfolio_series`.
+> A personal portfolio with a fictional streaming-platform aesthetic. It is not affiliated with Netflix or any other streaming service and uses none of their logos.
 
 ## Featured Projects
 
