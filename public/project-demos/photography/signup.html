@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <title>Signup page</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="center">
+        <h1>Register Here</h1>
+        <form class="sandboxAuthForm" action="#" method="GET">
+            <div class="txt_field">
+                <input type="text" required>
+                <span></span>
+                <label>Enter Your Email</label>
+            </div>
+            <div class="txt_field">
+                <input type="password" required>
+                <span></span>
+                <label>Create Password</label>
+            </div>
+            <div class="pass">Forgot Password?</div>
+            <input type="submit" value="Signup">
+            <div class="login_link"><br/>
+                <center>Already a member? <a href="login.html">Login</a></center><br/>
+            </div>
+        </form>
+    </div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var form = document.querySelector('.sandboxAuthForm');
+  if (!form) return;
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var inputs = form.querySelectorAll('input[type="password"], input[type="text"]');
+    for (var i = 0; i < inputs.length; i++) inputs[i].value = '';
+    var msg = document.getElementById('sandboxAuthNotice');
+    if (!msg) {
+      msg = document.createElement('p');
+      msg.id = 'sandboxAuthNotice';
+      msg.style.cssText = 'margin-top:12px;padding:8px 10px;border-radius:6px;background:#111827;color:#fca5a5;font-size:12px;text-align:center;';
+      form.appendChild(msg);
+    }
+    msg.textContent = 'Static UI Preview only: No authentication backend or credential storage is active.';
+  });
+});
+</script>
+</body>
+</html>
